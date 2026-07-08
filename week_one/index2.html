@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Learn JavaScript</title>
+</head>
+<body>
+    <h1 id="el">Elzero</h1>
+    <script>
+    // تكليف 2
+    document.getElementById("el").style.color = "blue";
+    document.getElementById("el").style.fontSize = "80px";
+    document.getElementById("el").style.fontWeight = "bold";
+    document.getElementById("el").style.textAlign = "center";
+    document.getElementById("el").style.fontFamily = "arial";
+
+
+
+    // تكليف 3
+    console.log(
+        "%celzero %cweb %cschool",
+        "color:red; font-size:40px;",
+        "color:green; font-size:40px; font-weight:bold;",
+        "color:blue; font-size:40px;",
+    );
+     // تكليف 4
+    console.group("group 1");
+        console.log("Message one");
+        console.log("Message two");
+            console.group("child group");    
+                console.log("Message one");
+                console.log("Message two");
+                    console.group(" grand child group");    
+                        console.log("Message one");
+                        console.log("Message two");
+                    console.groupEnd();
+        console.groupEnd();
+    console.groupEnd();
+    console.group("group 2");    
+        console.log("Message one");
+        console.log("Message two");
+    console.groupEnd();
+
+     // تكليف 5
+        console.table([
+        { name: "Omar"},
+        { name: "Mona" },
+        { name: "Omar"},
+        { name: "Mona" }
+    ]);
+    
+   // تكليف 6
+
+    //console.log("Iam In Console");
+    //document.write("Iam In Page");
+
+    /* console.log("Iam In Console");
+    document.write("Iam In Page");*/
+    </script>
+</body>
+</html>
